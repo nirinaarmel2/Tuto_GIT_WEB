@@ -1,0 +1,124 @@
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.total{
+    background-color: hsl(30, 38%, 92%);
+}
+ .card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+ }
+
+.descri{
+    margin-left: 2%;
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+
+}
+
+main{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section {
+    width: 60vh;
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    border-radius: 16px;
+    overflow: hidden;
+}   
+.parfum{
+    width: 50%;
+}
+
+.parfum img{
+    width: 100%;
+    height:100%;
+    object-fit: cover;
+}   
+
+main section div h{
+    width: 40%;
+    height: 40%;
+}
+
+#titre1{
+    font-size: small;
+    color: hsl(228, 12%, 48%);
+    padding-bottom:5%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+#titre2{
+    font-size:small;
+    padding-top:5%;
+    font-family: 'Montserrat', sans-serif;
+    color: hsl(228, 12%, 48%);
+    line-height: 1.5;
+    
+}
+
+#grandtitre{
+
+}
+
+.prix{
+    padding-top:5%;
+    display: flex;
+    justify-content: space-around;
+    font-size:25px;
+
+}
+
+.achat{
+    margin-top:10%;
+    display: flex;
+    justify-content: center;
+    margin-left: 10%;
+    margin-right: 10%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    background-color: hsl(158, 42%, 18%) ;
+    border-radius: 10px;
+    background-color: hsl(158, 36%, 37%);
+    border : 0;
+}
+
+#add{
+    color: aliceblue;
+}
+
+#remise {
+    font-weight: bold;
+}
+
+#ancien{
+text-decoration: line-through;
+font-size: xx-small;
+}
+
+
+/* Si la largeur de l'écran <= 425px alors*/
+@media (max-width: 450px) {
+    
+    .card{
+        display: flex;
+        flex-direction: column;
+        width: 90%;
+        
+    }
+    .parfum {
+        width: 100%;
+    }
+}

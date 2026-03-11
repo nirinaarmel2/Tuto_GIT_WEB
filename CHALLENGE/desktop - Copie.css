@@ -1,0 +1,34 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.total{
+    background-color: hsl(30, 38%, 92%);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main section {
+    width: 40%;
+    height: 40%;
+    background-color: hsl(0, 0%, 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 16px;
+}   
+
+main section div img{;
+    width: 100%;
+    height:100%
+}   
+
+main section div h{
+    width: 40%;
+    height: 40%;
+}
